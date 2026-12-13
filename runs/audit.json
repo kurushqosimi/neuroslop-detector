@@ -1,0 +1,98 @@
+{
+  "sha256": "00ac2e5e4f4941e6c81376557e1fad03df5c867fe8c4114728b833f97f911007",
+  "n": 4113,
+  "unique_texts": 4113,
+  "n_groups": 3788,
+  "sample_exact_matches": 20,
+  "by_generator": {
+    "DeepSeek-V4-Flash-0731": {
+      "en": 125,
+      "other": 7,
+      "ru": 142
+    },
+    "Llama-2-7b-chat-hf": {
+      "en": 24,
+      "other": 0,
+      "ru": 0
+    },
+    "Llama-3.1-70B-Instruct": {
+      "en": 74,
+      "other": 0,
+      "ru": 76
+    },
+    "Mistral-7B-Instruct-v0.3": {
+      "en": 93,
+      "other": 2,
+      "ru": 27
+    },
+    "Qwen2-72B-Instruct": {
+      "en": 144,
+      "other": 1,
+      "ru": 54
+    },
+    "Qwen3.5-122B-A10B-FP8-fix": {
+      "en": 102,
+      "other": 3,
+      "ru": 119
+    },
+    "human": {
+      "en": 2302,
+      "other": 222,
+      "ru": 596
+    }
+  },
+  "length": {
+    "0": {
+      "min": 4,
+      "median": 918.5,
+      "max": 263124
+    },
+    "1": {
+      "min": 504,
+      "median": 2319.0,
+      "max": 64024
+    }
+  },
+  "folds": {
+    "0": {
+      "0": 616,
+      "1": 187
+    },
+    "1": {
+      "0": 599,
+      "1": 223
+    },
+    "2": {
+      "0": 654,
+      "1": 189
+    },
+    "3": {
+      "0": 644,
+      "1": 185
+    },
+    "4": {
+      "0": 607,
+      "1": 209
+    }
+  },
+  "raw": {
+    "n": 4113,
+    "n_llm": 993,
+    "pr_auc": 1.0,
+    "roc_auc": 1.0,
+    "tpr_at_fpr_1pct": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "tpr": 1.0
+  },
+  "clean": {
+    "n": 4113,
+    "n_llm": 993,
+    "pr_auc": 0.2414296134208607,
+    "roc_auc": 0.5,
+    "tpr_at_fpr_1pct": 0.0,
+    "f1": 0.3889541715628672,
+    "fpr": 1.0,
+    "tpr": 1.0
+  }
+}

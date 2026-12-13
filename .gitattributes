@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cbm binary
+*.joblib binary
+*.parquet binary
+*.gz binary

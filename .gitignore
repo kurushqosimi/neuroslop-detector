@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.secrets/
+.env
+*.zip
+*.log
+cache/
+dist/
+models/encoder/
+data/public.*
+data/sample*
+data/pilot/
+data/controls/*.parquet
+data/controls/*.jsonl
+data/crawl/*.parquet

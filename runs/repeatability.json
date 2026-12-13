@@ -1,0 +1,12 @@
+{
+  "sample_input": {
+    "n": 20,
+    "seconds": 1.527624199999991,
+    "max_delta": 0.0
+  },
+  "public": {
+    "n": 4113,
+    "seconds": 36.39103370000157,
+    "max_delta": 0.0
+  }
+}
